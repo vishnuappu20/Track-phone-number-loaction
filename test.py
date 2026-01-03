@@ -1,0 +1,1 @@
+number ="xxxxxxxxxxxxx" # replace xxxxxxxxxxx with the phone number you want to track
